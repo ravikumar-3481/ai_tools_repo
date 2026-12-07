@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="1" stop-color="#0d1226"/>
+    </linearGradient>
+    <linearGradient id="arrow" gradientUnits="userSpaceOnUse" x1="398" y1="0" x2="886" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="260" rx="20" fill="url(#bg)"/>
+
+  <!-- step 1 -->
+  <g transform="translate(60 40)">
+    <rect width="320" height="180" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ff3b3b" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="44" cy="46" r="24" fill="#ff3b3b" fill-opacity="0.15" stroke="#ff3b3b"/>
+    <path d="M37 35 L37 57 L55 46 Z" fill="#ff3b3b"/>
+    <text x="84" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fca5a5" letter-spacing="2">STEP 1</text>
+    <text x="84" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Watch</text>
+    <text x="28" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">See it work in the video,</text>
+    <text x="28" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">explained in plain English.</text>
+  </g>
+
+  <path d="M398 130 L462 130" stroke="url(#arrow)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M452 118 L466 130 L452 142" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- step 2 -->
+  <g transform="translate(480 40)">
+    <rect width="320" height="180" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2"/>
+    <rect x="22" y="24" width="44" height="44" rx="10" fill="#22d3ee" fill-opacity="0.15" stroke="#22d3ee"/>
+    <rect x="32" y="32" width="18" height="22" rx="3" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+    <rect x="39" y="39" width="18" height="22" rx="3" fill="#0d1226" stroke="#67e8f9" stroke-width="2.5"/>
+    <text x="84" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#67e8f9" letter-spacing="2">STEP 2</text>
+    <text x="84" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Copy</text>
+    <text x="28" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">Open the video's folder and</text>
+    <text x="28" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">copy the prompt or the skill.</text>
+  </g>
+
+  <path d="M818 130 L882 130" stroke="url(#arrow)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M872 118 L886 130 L872 142" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- step 3 -->
+  <g transform="translate(900 40)">
+    <rect width="320" height="180" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#a855f7" stroke-opacity="0.8" stroke-width="2"/>
+    <circle cx="44" cy="46" r="24" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7"/>
+    <path d="M44 30 L47.5 41 L59 42 L50 49 L53 60 L44 53.5 L35 60 L38 49 L29 42 L40.5 41 Z" fill="#c084fc"/>
+    <text x="84" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#d8b4fe" letter-spacing="2">STEP 3</text>
+    <text x="84" y="64" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Build</text>
+    <text x="28" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">Paste it into your AI tool</text>
+    <text x="28" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#cbd5e1">and make it work for your job.</text>
+  </g>
+</svg>

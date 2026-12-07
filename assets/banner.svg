@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.55" stop-color="#0b1024"/>
+      <stop offset="1" stop-color="#140a26"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.12" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#glowA)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#glowB)"/>
+
+  <!-- agent network on the right -->
+  <g stroke="url(#line)" stroke-width="2" stroke-opacity="0.55" fill="none">
+    <path d="M900 120 L1010 80 L1130 150 L1060 260 L930 250 Z"/>
+    <path d="M900 120 L1060 260"/>
+    <path d="M1010 80 L930 250"/>
+    <path d="M1130 150 L1200 300"/>
+    <path d="M1060 260 L1200 300"/>
+    <path d="M930 250 L860 320"/>
+  </g>
+  <g>
+    <circle cx="1010" cy="80" r="16" fill="#22d3ee" opacity="0.35" filter="url(#soft)"/>
+    <circle cx="1060" cy="260" r="18" fill="#a855f7" opacity="0.4" filter="url(#soft)"/>
+    <circle cx="900" cy="120" r="7" fill="#67e8f9"/>
+    <circle cx="1010" cy="80" r="9" fill="#22d3ee"/>
+    <circle cx="1130" cy="150" r="7" fill="#c084fc"/>
+    <circle cx="1060" cy="260" r="10" fill="#a855f7"/>
+    <circle cx="930" cy="250" r="7" fill="#67e8f9"/>
+    <circle cx="1200" cy="300" r="6" fill="#f472b6"/>
+    <circle cx="860" cy="320" r="5" fill="#22d3ee"/>
+  </g>
+
+  <!-- play badge -->
+  <g transform="translate(80 92)">
+    <rect width="236" height="40" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <path d="M22 12 L22 28 L35 20 Z" fill="#ff3b3b"/>
+    <text x="48" y="26" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" letter-spacing="1.5">YOUTUBE · GITHUB</text>
+  </g>
+
+  <text x="78" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="url(#title)" letter-spacing="-1">AI with Surya</text>
+  <rect x="82" y="240" width="140" height="5" rx="2.5" fill="url(#line)"/>
+  <text x="80" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#cbd5e1">Prompts, skills and templates from every video.</text>
+  <text x="80" y="332" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#94a3b8">Real work with AI, explained simply. Copy it, run it, make it yours.</text>
+</svg>
