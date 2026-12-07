@@ -51,17 +51,15 @@ Viewers kept asking the same thing in the comments: *"Where can I get that promp
   </tr>
 </table>
 
-## Demo projects from the videos
+## Every video, with its folder
 
-Made-up businesses and apps built for the videos, so you can open them and see how they work.
-
-| Project | What it is |
-|---|---|
-| [fogline-demo](https://github.com/suryakunju/fogline-demo) | A made-up renters insurance site, built for a video. Not a real company. |
-| [splitnest-demo-site](https://github.com/suryakunju/splitnest-demo-site) | A demo app site used in a video |
-| [jyotis-bakery](https://github.com/suryakunju/jyotis-bakery) | A made-up bakery website |
-| [prompts](https://github.com/suryakunju/prompts) | Google AI Studio notebook: grounding with Google Maps |
-| [Surya_Anthropic-Masterclass-Files](https://github.com/suryakunju/Surya_Anthropic-Masterclass-Files) | Exercise files from my "Working with Claude" masterclass |
+| Date | Video | Folder |
+|---|---|---|
+| Dec 7, 2026 | [I tested every Antigravity Orchestrator team](https://www.youtube.com/watch?v=yo12aLljVyY) | [open](videos/2026-12-07-antigravity-orchestrator-teams/) |
+| Dec 6, 2026 | [10 GitHub repos you need with Antigravity](https://www.youtube.com/watch?v=8aL_Dk93oVE) | [open](videos/2026-12-06-10-github-repos-for-antigravity/) |
+| Dec 5, 2026 | [Antigravity rate limit: 5 fixes that saved me 4X](https://www.youtube.com/watch?v=Xj8qsdO79SU) | [open](videos/2026-12-05-antigravity-rate-limit/) |
+| Oct 3, 2026 | [Gemini Notebook: 6 new features](https://www.youtube.com/watch?v=p_4VPYx9Lgg) | [open](videos/2026-10-03-gemini-notebook-6-features/) |
+| Jul 19, 2026 | [Google TabFM: machine learning without training](https://www.youtube.com/watch?v=XwYPRLMLcNs) | [open](videos/2026-07-19-google-tabfm/) |
 
 ## About me
 
