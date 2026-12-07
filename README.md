@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@suryakunju"><img src="https://img.shields.io/youtube/channel/subscribers/UCz80JEs56coMRDd5OzYe_lw?style=for-the-badge&logo=youtube&logoColor=white&label=AI%20with%20Surya&color=FF0000" alt="YouTube subscribers"></a>
+  <a href="https://www.youtube.com/@suryakunju"><img src="https://img.shields.io/badge/YouTube-AI%20with%20Surya-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="AI with Surya on YouTube"></a>
   <a href="https://github.com/suryakunju/ai-with-surya/stargazers"><img src="https://img.shields.io/github/stars/suryakunju/ai-with-surya?style=for-the-badge&logo=github&color=22d3ee" alt="GitHub stars"></a>
 </p>
 
