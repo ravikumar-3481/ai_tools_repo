@@ -22,7 +22,7 @@ Viewers kept asking the same thing in the comments: *"Where can I get that promp
 
 - **The prompts**, word for word, exactly as I used them
 - **Skills and templates** you can drop into Claude, Gemini or Google Antigravity
-- **Sample data** to practise on
+- **Sample data** to practice on
 - **The steps**, with where to click
 - **What it costs** to run, and which plan you need
 - **The video**, so you can watch it work first
