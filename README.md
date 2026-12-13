@@ -55,6 +55,7 @@ Viewers kept asking the same thing in the comments: *"Where can I get that promp
 
 | Date | Video | Folder |
 |---|---|---|
+| Dec 13, 2026 | 9 free GitHub repos that turn Google Antigravity into a video studio | [open](videos/2026-12-13-9-free-repos-antigravity-video-studio/) |
 | Dec 7, 2026 | [I tested every Antigravity Orchestrator team so you don't have to](https://www.youtube.com/watch?v=yo12aLljVyY) | [open](videos/2026-12-07-antigravity-orchestrator-teams/) |
 | Dec 6, 2026 | [10 GitHub repos you need with Antigravity](https://www.youtube.com/watch?v=8aL_Dk93oVE) | [open](videos/2026-12-06-10-github-repos-for-antigravity/) |
 | Dec 5, 2026 | [Google Antigravity rate limit: 5 fixes that saved me 4X](https://www.youtube.com/watch?v=Xj8qsdO79SU) | [open](videos/2026-12-05-antigravity-rate-limit/) |
