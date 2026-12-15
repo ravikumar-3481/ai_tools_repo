@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.youtube.com/@suryakunju"><img src="assets/banner.svg" alt="AI with Surya: prompts, skills and templates from every video" width="100%"></a>
+  <a href="https://profileravi.vercel.app"><img src="assets/banner.svg" alt="AI with Surya: prompts, skills and templates from every video" width="100%"></a>
 </p>
 
 <p align="center">
